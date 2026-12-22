@@ -1,0 +1,36 @@
+{
+  "upload_type": "software",
+  "access_right": "open",
+  "grants": [
+    {
+      "id": "10.13039/100000001::2126148"
+    }
+  ],
+  "keywords": [
+    "Named Data Networking",
+    "NDN",
+    "information-centric networking",
+    "storage",
+    "Python"
+  ],
+  "license": "Apache-2.0",
+  "title": "ndn-python-database: lightweight packet storage for NDN applications in Python (NGIN Lab fork of ndn-python-storage)",
+  "description": "A lightweight Python library that gives Named Data Networking (NDN) applications a simple API for storing packets. This is the NGIN Lab fork of ndn-python-storage (https://github.com/justincpresley/ndn-python-storage), used as the storage layer for the Hydra federated data repository. Supported by NSF award 2126148.",
+  "creators": [
+    {
+      "name": "Presley, Justin C.",
+      "affiliation": "Tennessee Technological University"
+    },
+    {
+      "name": "Porteiro, Gabriel",
+      "affiliation": "Tennessee Technological University"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/justincpresley/ndn-python-storage",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}
